@@ -19,6 +19,7 @@ nguoi9 = ["Nguyễn Văn Trọng", 8, 9, 3]
 nguoi10 = ["Phạm Nguyễn Ngọc Dung", 9, 8, 9]
 ds = [nguoi1, nguoi2, nguoi3, nguoi4, nguoi5, nguoi6, nguoi7, nguoi8, nguoi9, nguoi10]
 df = pd.DataFrame(ds, columns = DataFrame)
+df.index = range(1, 11)
 # Tính điểm tổng kết
 df["Điểm tổng kết"] = ( df["Điểm chuyên cần"]*0.2 + df["Điểm giữa kỳ"]*0.3 + df["Điểm cuối kỳ"]*0.5)
 # Xếp loại sinh viên
